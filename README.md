@@ -368,3 +368,7 @@ _Generated for the production deployment of engineering.kingston.ac.in on Cloudf
 
 Developed By  Muhammed Hammad S Owner Of [Aetherion-labs](https://aetherionlabs.qzz.io/)
 My Portfolio [hammad986](https://hammad986.me)
+
+---
+
+*Founder of [PaperPlanePDF.me](https://paperplanepdf.me), an advanced PDF editor. Use it for free without signing in; some advanced features require an account, with 10 free OCR/AI uses per day.*
